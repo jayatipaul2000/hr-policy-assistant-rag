@@ -1,0 +1,4 @@
+embedding,top1_correct,top4_correct
+nomic (no prefix),27/29,28/29
+nomic (with prefix),25/29,28/29
+mxbai-embed-large,25/29,27/29
