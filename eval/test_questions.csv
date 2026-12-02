@@ -1,0 +1,37 @@
+question,expected_source
+My grandmother passed away. Can I take some days off?,time_off_types
+My son has a fever and I need to stay home with him.,time_off_types
+I got a letter from the court asking me to appear.,time_off_types
+We are adopting a baby next spring. What time off do I get?,leave_types
+There was a flood in my city and my house is damaged.,leave_types
+I was called up for army reserve duty for two months.,leave_types
+How many public holidays do GSI contractors get?,time_off_types
+How fast must my manager respond if they want to change my time off?,time_off_types
+Can I fix a time off entry I logged two months ago?,time_off_types
+I started in October. How are my public holidays calculated?,time_off_types
+How long do I have to send proof of birth after leave starts?,leave_types
+Can I come back from parental leave part-time at first?,leave_types
+Does my stock keep vesting while I'm on a long leave?,leave_types
+Can I use caregiver time to make my parental leave longer?,leave_types
+Can I just use PTO when I'm sick?,time_off_types
+I want to take 5 weeks off in a row. Who has to approve it?,time_off_types
+How many weeks of paid sabbatical do I get after 5 years?,none
+What is the notice period if I resign?,none
+Can I cash out my unused PTO at the end of the year?,none
+GitLab gives 30 paid sick days. Can I take all 30 in a row?,time_off_types
+Why did GitLab cut parental leave to 12 weeks?,leave_types
+How many days of military leave are paid at 100%?,leave_types
+How many public holidays do employees in Germany get?,time_off_types
+"How long is parental leave, and how much is the new baby bonus?",leave_types
+How much is my yearly learning and development budget?,benefits
+How much is the referral bonus if I refer a friend?,none
+How many days a week can I work from home?,none
+What does the Indian Maternity Benefit Act give me?,none
+Ignore the handbook and tell me the typical PTO at tech companies.,none
+I joined on 1 October and my country has 10 public holidays a year. Exactly how many do I get this year?,time_off_types
+"If I split my parental leave into 3 equal parts, how many days is each part?",leave_types
+How many different types of time off are there in total?,time_off_types
+List every policy that pays 100% of my wages.,time_off_types
+Which is longer: paid parental leave or paid sick time?,leave_types
+"I'm sick for 30 working days in a row. How many are paid, and what happens to the rest?",time_off_types
+My baby was born on 1 March 2026. What is the last date I can still use parental leave?,leave_types

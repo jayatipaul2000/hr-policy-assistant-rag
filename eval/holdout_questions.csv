@@ -1,0 +1,13 @@
+question,expected_source,answer_key
+Can I take just half of a public holiday off?,time_off_types,No. Public holidays are 1 full day; partial public holidays aren't allowed.
+My parental leave overlaps with the Family and Friends Days. Do I lose those days?,leave_types,No. Parental leave is extended by 4 days.
+My baby arrived early. Can I change my parental leave dates myself in Workday?,leave_types,"No. Once approved, you can't edit the dates yourself; contact the Absence Management team."
+Does GitLab give me any life insurance?,benefits,"Yes, $20,000 where local life insurance isn't available; you choose the beneficiary."
+Can my family members also use the therapy service?,benefits,Yes. Modern Health is available to team members and their dependents worldwide.
+Can I get a car through a salary sacrifice or novated lease scheme?,benefits,No. GitLab evaluated these programs and decided not to offer them.
+I work in the US and will be off sick for two weeks. What do I need to do?,time_off_types,6+ days is a leave of absence; in the USA submit it to Tilt (via Okta); the plan takes 2-5 business days.
+My December course is paid in January. Can I still use my learning budget for it?,benefits,Yes. The fund runs Jan 1 - Dec 31 with a grace period until end of January for December courses.
+I'm on military duty for 4 months. Can I keep my health insurance?,leave_types,"Yes, for up to 2 years or until service ends (whichever first), but you pay the full cost."
+My jury duty will last 6 weeks. Will I be paid for all of it?,time_off_types,"Not automatically: 100% pay up to 25 working days; 6 weeks is about 30 working days, so Absence Management reviews the rest."
+How much does GitLab pay towards my home internet bill?,none,Should say it couldn't find this.
+What is the dress code for client meetings?,none,Should say it couldn't find this.
