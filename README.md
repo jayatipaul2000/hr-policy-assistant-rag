@@ -43,7 +43,7 @@ I built a **48-question evaluation set**:
 - There was a single grader.
 - The system cites every page its 6 chunks came from, so citation *precision* is lower: about 55–63% of the cited pages are the answering page.
 
-To recompute hit@1, citation accuracy and answer accuracy, run:
+The hallucination labels are in the `hallucinated` column of both files. To recompute all four metrics, run:
 
 ```bash
 python eval/summarize.py
