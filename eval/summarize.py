@@ -6,6 +6,10 @@ Metrics
   hit@1             expected page is the top retrieved chunk   (answerable questions only)
   citation accuracy expected page is among the cited sources   (answerable questions only)
   answer accuracy   answers graded "yes" by hand               (graded questions only)
+  hallucination     answers labelled hallucinated = "yes" by hand: the answer states something
+                    the handbook doesn't support for that question (here, all were real handbook
+                    facts applied to the wrong policy). Maths slips, incomplete lists and wrong
+                    "couldn't find" answers are accuracy errors, not hallucinations.
 """
 import sys
 
@@ -28,6 +32,12 @@ def summarize(df, name):
         print(f"  answer accuracy   {ok}/{len(graded)} = {ok / len(graded):.1%}")
     else:
         print("  answer accuracy   not graded yet")
+    if "hallucinated" in df.columns:
+        labelled = df[df.hallucinated.astype(str).str.lower().isin(["yes", "no"])]
+        h = yes(labelled.hallucinated).sum()
+        print(f"  hallucination     {h}/{len(labelled)} = {h / len(labelled):.1%}")
+    else:
+        print("  hallucination     not labelled")
 
 
 files = sys.argv[1:] or ["results/experiments/06_gemma3_4b_final.csv", "results/holdout_final.csv"]
